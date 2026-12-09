@@ -7,7 +7,7 @@ I'm Harsh Chauhan a Software Engineer building reliable, maintainable and scalab
 
 ---
 
-### 📌 Currently Working
+### 📌 Currently 
 * Exploring backend development, software architecture, and building practical projects.
 ---
 
