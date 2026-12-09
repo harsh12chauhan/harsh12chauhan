@@ -1,7 +1,6 @@
-
 # Hi there 👋
 
-I'm Harsh Chauhan a software Engineer building reliable, maintainable and scalable applications. 
+I'm Harsh Chauhan a Software Engineer building reliable, maintainable and scalable applications. 
 
 💻 Interested in Backend Engineering & Software Development  
 🎓 Computer Science Graduate | CDAC Certified
